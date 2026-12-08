@@ -5,28 +5,28 @@
     "": {
       "name": "solarman-matter",
       "dependencies": {
-        "@matter/main": "^0.18.0",
+        "@matter/main": "^0.18.1",
       },
       "devDependencies": {
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "typescript": "^7.0.2",
       },
     },
   },
   "packages": {
-    "@matter/general": ["@matter/general@0.18.0", "", { "dependencies": { "@noble/curves": "^2.4.0", "@noble/hashes": "^2.4.0", "@noble/post-quantum": "^0.7.1" } }, "sha512-/gk5qFk1+O5LT5XdqLidehh9nZE1QuTSzmeDxE4J5ZgbK3/nLXjI4+81Q8PYLSwxbkLjPgOLUj1H1sB7ATu40Q=="],
+    "@matter/general": ["@matter/general@0.18.1", "", { "dependencies": { "@noble/curves": "^2.4.0", "@noble/hashes": "^2.4.0", "@noble/post-quantum": "^0.7.1" } }, "sha512-8ysTisYf4t3H0FkyRjIZSzVU+wqBDkvG6xAEp1cbhbmaMNRfZC89eu2R8ssKBJE5JSglzz/i3TOt4Wc/83zjLg=="],
 
-    "@matter/main": ["@matter/main@0.18.0", "", { "dependencies": { "@matter/general": "0.18.0", "@matter/model": "0.18.0", "@matter/node": "0.18.0", "@matter/protocol": "0.18.0", "@matter/types": "0.18.0" }, "optionalDependencies": { "@matter/nodejs": "0.18.0" } }, "sha512-4L/SzEJUqquePcxxrLxO+7AD6443YHHlf/eDIIJGGCngYx4Z7x/hiVFPxoPBdF2KpxgCquPmqb4Nyho8ABsNjw=="],
+    "@matter/main": ["@matter/main@0.18.1", "", { "dependencies": { "@matter/general": "0.18.1", "@matter/model": "0.18.1", "@matter/node": "0.18.1", "@matter/protocol": "0.18.1", "@matter/types": "0.18.1" }, "optionalDependencies": { "@matter/nodejs": "0.18.1" } }, "sha512-dzRvPy+h6Dl7enJRI60M7YUNxu1pkh5s0n5nr9qhk6rbs0B/9FoD9IEGxuQZ5J53hS4VgJiZy8ZBrHJW91kkmg=="],
 
-    "@matter/model": ["@matter/model@0.18.0", "", { "dependencies": { "@matter/general": "0.18.0" } }, "sha512-tk07q2fU6A0hkPh+BCMteiePiSeXk3Jj+xAukU4QHBBPv8LoEEpfMQOpubnBlkvwP4h/ArKWSFxMP6TJaLPVQg=="],
+    "@matter/model": ["@matter/model@0.18.1", "", { "dependencies": { "@matter/general": "0.18.1" } }, "sha512-ovUCAoM06qQatONeSJm/ZeGv/qlqOfvtcgrPk1afnLRiEGNewyn9yY/x6bAM0RCbPmAk9uH4GwUR8lMi02Tvpw=="],
 
-    "@matter/node": ["@matter/node@0.18.0", "", { "dependencies": { "@matter/general": "0.18.0", "@matter/model": "0.18.0", "@matter/protocol": "0.18.0", "@matter/types": "0.18.0" } }, "sha512-ZDpvkUH/0KnXgb/bnaTzUjlfynVEmStZMDEOVXFyZyCeaUSy06P1KCIyU39vuCvlR8WRLQ8z3Jf+eHxoW2+HNw=="],
+    "@matter/node": ["@matter/node@0.18.1", "", { "dependencies": { "@matter/general": "0.18.1", "@matter/model": "0.18.1", "@matter/protocol": "0.18.1", "@matter/types": "0.18.1" } }, "sha512-SCgt2ARIrKUQruyf2yz70J1Un/QvpqL1/GfkM8tiZ1Zv+R5vdS4GJz3PcqZI/GZ8A1isniQwUYvMhIuoKP5HAg=="],
 
-    "@matter/nodejs": ["@matter/nodejs@0.18.0", "", { "dependencies": { "@matter/general": "0.18.0", "@matter/node": "0.18.0", "@matter/protocol": "0.18.0", "@matter/types": "0.18.0" } }, "sha512-4du5G6hF5e81aHSc6mfWN7+feWAw3gGCNG4ZsL/xeuO27klTvvLGiIddL9E7mxVxacctjsFUnIBaAPXnnsFQkQ=="],
+    "@matter/nodejs": ["@matter/nodejs@0.18.1", "", { "dependencies": { "@matter/general": "0.18.1", "@matter/node": "0.18.1", "@matter/protocol": "0.18.1", "@matter/types": "0.18.1" } }, "sha512-7pdSxFjoAPux/uB7P0dGLP7lQpsoEMwIidyiZZ8hr361D90HxPab9fUufpNoMQam3PY8oKIP7HmzG1dI+YOfnQ=="],
 
-    "@matter/protocol": ["@matter/protocol@0.18.0", "", { "dependencies": { "@matter/general": "0.18.0", "@matter/model": "0.18.0", "@matter/types": "0.18.0" } }, "sha512-jRN4mgWBq741JKu9/XqYtPW0Arw3gQorp/HKyuwdJx/oAUls6FX2dvJis3t+2qm5EzSr4xyYle4onl6Z46pV9Q=="],
+    "@matter/protocol": ["@matter/protocol@0.18.1", "", { "dependencies": { "@matter/general": "0.18.1", "@matter/model": "0.18.1", "@matter/types": "0.18.1" } }, "sha512-LT/49Y5yVGRIWTVDMUvIZRBUyi5cTHIJTvzh0A1x8lrCtyE93pyCl/dssWfM+qgk5443vl1ZqnPZJZ6z2L6OAA=="],
 
-    "@matter/types": ["@matter/types@0.18.0", "", { "dependencies": { "@matter/general": "0.18.0", "@matter/model": "0.18.0" } }, "sha512-SQqMxT5wCRMOaH1JU5Pk1/fotaMDxPVPcPapdCwhoAtIwAIv1aqiyHVqe3N2jkcxbZPmHihztJ876JbRpPo8dw=="],
+    "@matter/types": ["@matter/types@0.18.1", "", { "dependencies": { "@matter/general": "0.18.1", "@matter/model": "0.18.1" } }, "sha512-9xBXt3iospSGLEWRlWqFsxw7N+dey57tLHdkE+ydq9UdxBKIIOuCJk6FcFBBvqTcTBDCyZ3DJrSa5Zh2ArSZJQ=="],
 
     "@noble/ciphers": ["@noble/ciphers@2.4.0", "", {}, "sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw=="],
 
@@ -36,7 +36,7 @@
 
     "@noble/post-quantum": ["@noble/post-quantum@0.7.1", "", { "dependencies": { "@noble/ciphers": "2.4.0", "@noble/curves": "2.4.0", "@noble/hashes": "2.4.0" } }, "sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q=="],
 
-    "@types/node": ["@types/node@26.6.6", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog=="],
+    "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
 
     "@typescript/typescript-aix-ppc64": ["@typescript/typescript-aix-ppc64@7.0.2", "", { "os": "aix", "cpu": "ppc64" }, "sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ=="],
 
